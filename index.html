@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>String Methods Playground</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <h1>String Methods Playground</h1>
+      <p>
+        Test <strong>includes()</strong> and <strong>slice()</strong>
+        with your own text in a real interactive app.
+      </p>
+    </div>
+
+    <div class="content">
+      <div class="panel">
+        <h2>includes() Demo</h2>
+
+        <label for="sentenceInput">Sentence</label>
+        <textarea id="sentenceInput">freeCodeCamp is a great place to learn web development.</textarea>
+
+        <label for="searchInput">Search text</label>
+        <input id="searchInput" type="text" value="freeCodeCamp" />
+
+        <button class="primary" id="checkIncludesBtn">Check includes()</button>
+        <p class="muted">Tip: includes() is case-sensitive.</p>
+      </div>
+
+      <div class="panel">
+        <h2>slice() Demo</h2>
+
+        <label for="messageInput">Message</label>
+        <textarea id="messageInput">Welcome to freeCodeCamp!</textarea>
+
+        <div class="row">
+          <div>
+            <label for="startInput">Start index</label>
+            <input id="startInput" type="number" value="11" />
+          </div>
+
+          <div>
+            <label for="endInput">End index</label>
+            <input id="endInput" type="number" value="23" />
+          </div>
+        </div>
+
+        <button class="primary" id="runSliceBtn">Run slice()</button>
+      </div>
+
+      <div class="panel results">
+        <h2>Output Console</h2>
+        <div class="console" id="consoleOutput">Click a button to see the result here.</div>
+
+        <div class="actions">
+          <button class="primary" id="runAllBtn">Run Full Demo</button>
+          <button class="secondary" id="clearBtn">Clear Output</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
